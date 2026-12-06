@@ -216,7 +216,7 @@ most of the command surface is exercised and is invisible to the first.
 
 ## Status
 
-Used daily on real multi-repository work, by one person. Each design document under
+Used daily on real multi-repository work. Each design document under
 `docs/design/` states its own build status at the top; some of what they specify is built
 and some is not. The backlog of what is known, shaped and not yet done — including where
 the verification is thinner than it should be — is tracked privately rather than here.
